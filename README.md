@@ -3,6 +3,7 @@
 Learning project: a blog application built with Django.
 
 **Type:** coursework, learning project (2022)
+**Provider:** Yandex Practicum
 
 ## Contents
 `yatube/` — Django project: posts and groups, author pages, comments, admin panel, templates and static files.
