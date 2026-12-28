@@ -1,5 +1,17 @@
-# backend_community_homework
+# Django Blog — Learning Project
 
-[![Поддержать рублём ->](https://img.shields.io/badge/₽-Поддержать_через_ЮMoney-8B3FFC?logo=yandex)](https://yoomoney.ru/fundraise/1IQJ4619TEB.260705)
+Learning project: a blog application built with Django.
 
-[![CI](https://github.com/yandex-praktikum/hw02_community/actions/workflows/python-app.yml/badge.svg?branch=master)](https://github.com/yandex-praktikum/hw02_community/actions/workflows/python-app.yml)
+**Type:** coursework, learning project (2022)
+
+## Contents
+`yatube/` — Django project: posts and groups, author pages, comments, admin panel, templates and static files.
+
+## Stack
+Python, Django, SQLite. Dependencies in `requirements.txt`.
+
+## Licence
+BSD 3-Clause (as provided with the coursework template).
+
+## Note
+Guided coursework, not an original product. Kept as a record of Django fundamentals.
